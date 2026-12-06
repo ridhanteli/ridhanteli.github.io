@@ -299,3 +299,26 @@ nav a:hover, nav a[aria-current], .header-contact:hover { color: var(--accent); 
  .directory a{padding:12px}.directory small{margin-bottom:3px}
 }
 @media(max-width:360px){.school-cover{font-size:1.35rem}}
+
+/* Biography and public profiles */
+.biography{max-width:1040px;padding-block:clamp(48px,7vw,100px)}
+.biography h1{font:400 clamp(3rem,8vw,7.8rem)/1 var(--serif);letter-spacing:-.04em;margin:20px 0}
+.biography h1 em,.team-link,.biography p a{color:var(--accent)}
+.biography p a,.team-link{text-decoration:underline;text-underline-offset:3px}
+.biography-intro{font-size:clamp(1.2rem,2.1vw,1.75rem);max-width:42ch;margin-bottom:clamp(36px,6vw,80px)}
+.biography section{display:grid;grid-template-columns:1fr 1.55fr;gap:24px;border-top:1px solid var(--line);padding-block:clamp(28px,4vw,52px)}
+.biography h2{font:400 clamp(2rem,3.4vw,3.2rem)/1.1 var(--serif)}
+.biography h3{font-size:1.08rem;margin-bottom:6px}
+.biography section p{max-width:61ch;color:var(--muted);line-height:1.65}
+.biography p+p,.biography p+h3{margin-top:20px}
+.profile-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px}
+.profile-list a{border-top:1px solid #bcbeb6;padding:14px 0;display:grid;gap:4px;text-decoration:none;overflow-wrap:anywhere}
+.profile-list a:hover strong,.profile-list strong span{color:var(--accent)}
+.profile-list small{color:var(--muted);font:400 .8rem var(--mono)}
+.biography .profile-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.site-footer .profile-list{padding-bottom:26px}
+@media(max-width:760px){
+ .biography section{grid-template-columns:minmax(0,1fr)}
+ .profile-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+}
+@media(max-width:360px){.profile-list small{font-size:.73rem}}

@@ -1,6 +1,6 @@
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 const progress = document.querySelector(".reading-progress");
-const navigation = Array.from(document.querySelectorAll("nav a"), link => ({
+const navigation = Array.from(document.querySelectorAll('nav a[href^="#"]'), link => ({
   link,
   section: document.getElementById(link.hash.slice(1))
 }));
