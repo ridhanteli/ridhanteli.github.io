@@ -3,8 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ridhan Teli — Projects & Companies</title>
-  <meta name="description" content="Ridhan Teli, student and co-founder & CTO of Modulark and Morvek. See Emberline, the TARS V model rocket, and my work with YuviPep.">
+  <title>Ridhan Teli | Co-founder &amp; CTO of Modulark and Morvek</title>
+  <meta name="description" content="Ridhan Teli is a student and co-founder and CTO of Modulark and Morvek in Karnataka, India. His projects include Emberline, TARS V and the CBSE Skill Expo TVC Rocket.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ridhan Teli | Co-founder &amp; CTO of Modulark and Morvek">
+  <meta property="og:description" content="Ridhan Teli is a student and co-founder and CTO of Modulark and Morvek in Karnataka, India. His projects include Emberline, TARS V and the CBSE Skill Expo TVC Rocket.">
+  <meta property="og:url" content="https://ridhanteli.in/">
+  <meta property="og:site_name" content="Ridhan Teli">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ridhanteli.in/#website",
+      "name": "Ridhan Teli",
+      "url": "https://ridhanteli.in/",
+      "publisher": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ridhanteli.in/#profile",
+      "name": "Ridhan Teli | Co-founder & CTO of Modulark and Morvek",
+      "url": "https://ridhanteli.in/",
+      "isPartOf": {
+        "@id": "https://ridhanteli.in/#website"
+      },
+      "mainEntity": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ridhanteli.in/#person",
+      "name": "Ridhan Teli",
+      "givenName": "Ridhan",
+      "familyName": "Teli",
+      "url": "https://ridhanteli.in/",
+      "description": "Ridhan Teli is a student and co-founder and CTO of Modulark and Morvek in Karnataka, India. His projects include Emberline, TARS V and the CBSE Skill Expo TVC Rocket.",
+      "jobTitle": "Co-founder and Chief Technology Officer",
+      "worksFor": [
+        {
+          "@id": "https://ridhanteli.in/#modulark"
+        },
+        {
+          "@id": "https://ridhanteli.in/#morvek"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/ridhanteli/",
+        "https://github.com/ridhanteli",
+        "https://www.instagram.com/ridhanteli.exe/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ridhanteli.in/#modulark",
+      "name": "Modulark",
+      "founder": {
+        "@id": "https://ridhanteli.in/#person"
+      },
+      "url": "https://modularktech.com/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ridhanteli.in/#morvek",
+      "name": "Morvek",
+      "founder": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    }
+  ]
+}</script>
   <meta name="theme-color" content="#f5f3ee">
   <link rel="canonical" href="https://ridhanteli.in/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,6 +85,36 @@
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="portfolio.css">
   <script src="portfolio.js" defer></script>
+<style>
+  .mast {background:radial-gradient(ellipse at 80% 20%,#264c59,transparent 65%),#122d38;color:#fcfaf4}
+  .mast .hero {padding-block:clamp(44px,5.5vw,84px);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .mast .hero h1 {font-size:clamp(4rem,8vw,8rem)}
+  .mast .hero h1 em,.mast .intro a {color:#f5d695}
+  .mast .hero-location,.mast .hero-note {color:#cadcde}
+  .mast .hero-location span {background:#f5d695;border:0;box-shadow:0 0 0 5px #f5d69522}
+  .mast .instrument {box-shadow:0 20px 50px #031b2544;color:var(--ink)}
+  .mast :focus-visible {outline:3px solid #eeac42;outline-offset:4px}
+  .mast .hero-links {gap:10px 22px}
+  .mast .text-link {padding-block:8px;text-decoration-color:#75949d}
+  .mast .text-link:hover {color:#f5d695}
+  .highlights {display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #607e87}
+  .highlights a {padding:24px 6%;display:grid;gap:7px;border-inline-start:1px solid #607e87;text-decoration:none;transition:background .2s}
+  .highlights a:first-child {border:0}
+  .highlights a:hover {background:#ffffff0e}
+  .highlights small {font:500 .73rem var(--mono);letter-spacing:.06em;color:#f5d695;text-transform:uppercase}
+  .highlights b {font-size:clamp(.96rem,1.35vw,1.25rem);font-weight:500}
+  .highlights span {float:right;margin-left:9px;color:#cadcde}
+  .about-detail,.footer-links {min-width:0;overflow-wrap:anywhere}
+  @media(max-width:900px){
+    .mast .hero {grid-template-columns:minmax(0,1fr)}
+    .mast .hero h1 {font-size:clamp(3.3rem,14vw,7rem)}
+    .mast .hero-links {gap:6px 14px}
+  }
+  @media(max-width:680px){
+    .highlights {grid-template-columns:1fr}
+    .highlights a {border:0;border-top:1px solid #607e87;padding:16px 0}
+  }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,16 +132,16 @@
   </header>
 
   <main id="main">
+    <div class="mast">
     <section class="hero wrap" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow hero-location"><span></span> Karnataka, India</p>
         <h1 id="hero-title">Ridhan <em>Teli.</em></h1>
         <p class="intro">I’m a student and the co-founder &amp; CTO of <a href="#modulark">Modulark</a> and <a href="#morvek">Morvek</a>.</p>
-        <p class="hero-note">I build software with my team and hardware for the fun of seeing if it works.</p>
-        <div class="hero-links">
-          <a href="#projects" class="button primary">See my work <span aria-hidden="true">↓</span></a>
-          <a href="https://github.com/ridhanteli" class="text-link">GitHub <span aria-hidden="true">↗</span></a>
-        </div>
+        <p class="hero-note">I write software for schools, map wildfires and build model rockets.</p>
+        <div class="hero-links"><a class="text-link" rel="me" href="https://www.linkedin.com/in/ridhanteli/">LinkedIn <span aria-hidden="true">↗</span></a>
+<a class="text-link" rel="me" href="https://github.com/ridhanteli">GitHub <span aria-hidden="true">↗</span></a>
+<a class="text-link" rel="me" href="https://www.instagram.com/ridhanteli.exe/">Instagram <span aria-hidden="true">↗</span></a></div>
       </div>
 
       <figure class="instrument" aria-label="Interactive illustrations of selected projects">
@@ -60,6 +162,12 @@
       </figure>
     </section>
 
+    <div class="highlights wrap">
+      <a href="#rocket"><small>CBSE Skill Expo</small><b>First place in Karnataka <span aria-hidden="true">↓</span></b></a>
+      <a href="#emberline"><small>Emberline</small><b>Space Apps Global Nominee <span aria-hidden="true">↓</span></b></a>
+      <a href="#tars-v"><small>TARS V</small><b>A ₹300 model rocket <span aria-hidden="true">↓</span></b></a>
+    </div>
+    </div>
     <section class="work-section wrap" id="projects" aria-labelledby="work-title">
       <div class="section-heading reveal"><h2 id="work-title">Selected <em>work.</em></h2><span>Software &amp; hardware</span></div>
       <div class="projects-grid">
@@ -83,9 +191,9 @@
 
         <article class="project project-feature reveal" id="emberline">
           <div class="project-copy">
-            <p class="eyebrow">NASA Space Apps Challenge · 2026</p>
+            <p class="eyebrow">NASA Space Apps Challenge · 2026 · Global Nominee</p>
             <h3>Emberline</h3>
-            <p>When NASA’s active-fire record switched from MODIS to VIIRS, the change in sensors made the two eras hard to compare. Our team built Emberline to align 23 years of observations and show the raw and adjusted records side by side.</p>
+            <p>When NASA’s active-fire record switched from MODIS to VIIRS, the change in sensors made the two eras hard to compare. Our team, Modulark, built Emberline to align 23 years of observations and show the raw and adjusted records side by side.</p>
             <a class="text-link" href="https://emberline-ten.vercel.app/">Explore Emberline <span aria-hidden="true">↗</span></a>
           </div>
           <div class="project-art fire-art" aria-hidden="true">
@@ -162,11 +270,11 @@
     </section>
 
     <section class="about-section wrap" id="about" aria-labelledby="about-title">
-      <div class="section-heading reveal"><h2 id="about-title">About <em>me.</em></h2></div>
+      <div class="section-heading reveal"><h2 id="about-title">About <em>Ridhan Teli.</em></h2></div>
       <div class="about-grid reveal">
-        <p class="about-lead">I build software and launch model rockets.</p>
+        <p class="about-lead">I’m a student in Karnataka, India.</p>
         <div class="about-detail">
-          <p>I’m in ninth grade. I co-founded Modulark and Morvek with <a href="https://www.shishirbhat.in/">Shishir Bhat</a>, and we’ve worked together on a wildfire-data project and a rocket for the CBSE Skill Expo.</p>
+          <p>I’m the chief technology officer at two companies I co-founded, Modulark and Morvek. My co-founder is <a href="https://www.shishirbhat.in/">Shishir Bhat</a>. Our NASA Space Apps Challenge team, Modulark, was a Global Nominee for Emberline in 2026. We also built the TVC Rocket for the CBSE Skill Expo.</p>
           <p>Outside that work, I run Arch Linux, tinker with microcontrollers, and have spent more time than I’d like to admit getting macOS to boot on an old PC.</p>
         </div>
       </div>
@@ -179,8 +287,9 @@
         <h2>Say <em>hello.</em></h2>
         <div class="footer-links">
           <a class="text-link" href="mailto:ridhanteli@gmail.com">ridhanteli@gmail.com <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://github.com/ridhanteli">GitHub <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://www.instagram.com/ridhanteli/">Instagram <span aria-hidden="true">↗</span></a>
+          <a class="text-link" rel="me" href="https://www.linkedin.com/in/ridhanteli/">LinkedIn <span aria-hidden="true">↗</span></a>
+<a class="text-link" rel="me" href="https://github.com/ridhanteli">GitHub <span aria-hidden="true">↗</span></a>
+<a class="text-link" rel="me" href="https://www.instagram.com/ridhanteli.exe/">Instagram <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="footer-bottom"><span>© 2026 Ridhan Teli</span><a href="#hero">Back to top <span aria-hidden="true">↑</span></a></div>
@@ -188,3 +297,4 @@
   </footer>
 </body>
 </html>
+
