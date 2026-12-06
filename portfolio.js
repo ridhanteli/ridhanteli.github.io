@@ -14,7 +14,7 @@ function updateProgress() {
   const threshold = Math.max(110, window.innerHeight * .27);
   const current = contact.getBoundingClientRect().top <= threshold
     ? null
-    : navigation.findLast(({ section }) => section.getBoundingClientRect().top <= threshold)?.link;
+    : [...navigation].reverse().find(({ section }) => section.getBoundingClientRect().top <= threshold)?.link;
   if (current !== activeNavigation) {
     activeNavigation?.removeAttribute("aria-current");
     current?.setAttribute("aria-current", "location");
@@ -507,3 +507,4 @@ function startProjectSketches() {
 
 startProjectSketches();
 startFlightIllustration();
+
