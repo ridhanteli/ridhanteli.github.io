@@ -84,7 +84,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js" defer></script>
+  <script src="portfolio.js?v=2" defer></script>
 <style>
   .mast {background:radial-gradient(ellipse at 80% 20%,#264c59,transparent 65%),#122d38;color:#fcfaf4}
   .mast .hero {padding-block:clamp(44px,5.5vw,84px);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -114,6 +114,8 @@
     .highlights {grid-template-columns:1fr}
     .highlights a {border:0;border-top:1px solid #607e87;padding:16px 0}
   }
+  .section-heading {flex-wrap:wrap}
+  @media(max-width:360px){.section-heading h2{font-size:2.5rem}}
   </style>
 </head>
 <body>
