@@ -508,3 +508,17 @@ function startProjectSketches() {
 startProjectSketches();
 startFlightIllustration();
 
+
+const copyBio = document.getElementById("copy-bio");
+if (copyBio && navigator.clipboard) {
+  copyBio.hidden = false;
+  copyBio.addEventListener("click", async () => {
+    const status = document.getElementById("bio-status");
+    try {
+      await navigator.clipboard.writeText(document.getElementById("short-bio").textContent);
+      status.textContent = "Bio copied.";
+    } catch {
+      status.textContent = "Select the bio to copy it manually.";
+    }
+  });
+}

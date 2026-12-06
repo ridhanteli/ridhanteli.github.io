@@ -10,7 +10,7 @@
   <meta property="og:description" content="Ridhan Teli is a student and co-founder and CTO of Modulark and Morvek in Karnataka, India. His projects include Emberline, TARS V and the CBSE Skill Expo TVC Rocket.">
   <meta property="og:url" content="https://ridhanteli.in/">
   <meta property="og:site_name" content="Ridhan Teli">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -33,7 +33,29 @@
       },
       "mainEntity": {
         "@id": "https://ridhanteli.in/#person"
-      }
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@id": "https://ridhanteli.in/#person"
+      },
+      "description": "Ridhan Teli is a student in Karnataka, India, and co-founder and chief technology officer of Modulark and Morvek. He worked on Emberline, a wildfire data project for the NASA Space Apps Challenge, and co-created the TVC Rocket project that placed first in Karnataka at the CBSE Skill Expo.",
+      "mentions": [
+        {
+          "@id": "https://ridhanteli.in/#tars-v"
+        },
+        {
+          "@id": "https://ridhanteli.in/#emberline"
+        },
+        {
+          "@id": "https://ridhanteli.in/#rocket"
+        },
+        {
+          "@id": "https://ridhanteli.in/#prudence"
+        },
+        {
+          "@id": "https://ridhanteli.in/#yuvipep"
+        }
+      ]
     },
     {
       "@type": "Person",
@@ -42,7 +64,7 @@
       "givenName": "Ridhan",
       "familyName": "Teli",
       "url": "https://ridhanteli.in/",
-      "description": "Ridhan Teli is a student and co-founder and CTO of Modulark and Morvek in Karnataka, India. His projects include Emberline, TARS V and the CBSE Skill Expo TVC Rocket.",
+      "description": "Ridhan Teli is a student in Karnataka, India, and co-founder and chief technology officer of Modulark and Morvek. He worked on Emberline, a wildfire data project for the NASA Space Apps Challenge, and co-created the TVC Rocket project that placed first in Karnataka at the CBSE Skill Expo.",
       "jobTitle": "Co-founder and Chief Technology Officer",
       "worksFor": [
         {
@@ -56,6 +78,14 @@
         "https://www.linkedin.com/in/ridhanteli/",
         "https://github.com/ridhanteli",
         "https://www.instagram.com/ridhanteli.exe/"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://ridhanteli.in/#profile"
+      },
+      "knowsAbout": [
+        "Software development",
+        "Model rocketry",
+        "Wildfire data visualization"
       ]
     },
     {
@@ -74,6 +104,57 @@
       "founder": {
         "@id": "https://ridhanteli.in/#person"
       }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ridhanteli.in/#tars-v",
+      "name": "TARS V",
+      "description": "Ridhan Teli built this model rocket from scratch for ₹300. It launched successfully on its first try and came back under a parachute.",
+      "url": "https://ridhanteli.in/#tars-v",
+      "contributor": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ridhanteli.in/#emberline",
+      "name": "Emberline",
+      "description": "When NASA’s active-fire record switched from MODIS to VIIRS, the change in sensors made the two eras hard to compare. Team Modulark built Emberline to align 23 years of observations and show the raw and adjusted records side by side.",
+      "url": "https://ridhanteli.in/#emberline",
+      "contributor": {
+        "@id": "https://ridhanteli.in/#person"
+      },
+      "sameAs": "https://emberline-ten.vercel.app/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ridhanteli.in/#rocket",
+      "name": "TVC Rocket",
+      "description": "Shishir Bhat and Ridhan Teli took first in Karnataka at the CBSE Skill Expo with our thrust-vector-control rocket project and qualified for the national round.",
+      "url": "https://ridhanteli.in/#rocket",
+      "contributor": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ridhanteli.in/#prudence",
+      "name": "Prudence School",
+      "description": "A website Modulark built for Prudence International School in Tumakuru. Families can explore academics, admissions, school life and the photo gallery.",
+      "url": "https://ridhanteli.in/#prudence",
+      "contributor": {
+        "@id": "https://ridhanteli.in/#person"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ridhanteli.in/#yuvipep",
+      "name": "Posture correction",
+      "description": "During Ridhan Teli’s internship at YuviPep, his team built a posture-correction system using Python.",
+      "url": "https://ridhanteli.in/#yuvipep",
+      "contributor": {
+        "@id": "https://ridhanteli.in/#person"
+      }
     }
   ]
 }</script>
@@ -83,40 +164,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js?v=2" defer></script>
-<style>
-  .mast {background:radial-gradient(ellipse at 80% 20%,#264c59,transparent 65%),#122d38;color:#fcfaf4}
-  .mast .hero {padding-block:clamp(44px,5.5vw,84px);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .mast .hero h1 {font-size:clamp(4rem,8vw,8rem)}
-  .mast .hero h1 em,.mast .intro a {color:#f5d695}
-  .mast .hero-location,.mast .hero-note {color:#cadcde}
-  .mast .hero-location span {background:#f5d695;border:0;box-shadow:0 0 0 5px #f5d69522}
-  .mast .instrument {box-shadow:0 20px 50px #031b2544;color:var(--ink)}
-  .mast :focus-visible {outline:3px solid #eeac42;outline-offset:4px}
-  .mast .hero-links {gap:10px 22px}
-  .mast .text-link {padding-block:8px;text-decoration-color:#75949d}
-  .mast .text-link:hover {color:#f5d695}
-  .highlights {display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #607e87}
-  .highlights a {padding:24px 6%;display:grid;gap:7px;border-inline-start:1px solid #607e87;text-decoration:none;transition:background .2s}
-  .highlights a:first-child {border:0}
-  .highlights a:hover {background:#ffffff0e}
-  .highlights small {font:500 .73rem var(--mono);letter-spacing:.06em;color:#f5d695;text-transform:uppercase}
-  .highlights b {font-size:clamp(.96rem,1.35vw,1.25rem);font-weight:500}
-  .highlights span {float:right;margin-left:9px;color:#cadcde}
-  .about-detail,.footer-links {min-width:0;overflow-wrap:anywhere}
-  @media(max-width:900px){
-    .mast .hero {grid-template-columns:minmax(0,1fr)}
-    .mast .hero h1 {font-size:clamp(3.3rem,14vw,7rem)}
-    .mast .hero-links {gap:6px 14px}
-  }
-  @media(max-width:680px){
-    .highlights {grid-template-columns:1fr}
-    .highlights a {border:0;border-top:1px solid #607e87;padding:16px 0}
-  }
-  .section-heading {flex-wrap:wrap}
-  @media(max-width:360px){.section-heading h2{font-size:2.5rem}}
-  </style>
+  <link rel="stylesheet" href="portfolio.css?v=3">
+  <script src="portfolio.js?v=3" defer></script>
+
+<meta property="og:image" content="https://ridhanteli.in/profile-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ridhan Teli, co-founder and CTO of Modulark and Morvek">
+  <meta property="profile:first_name" content="Ridhan">
+  <meta property="profile:last_name" content="Teli">
+  <meta name="author" content="Ridhan Teli">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -138,9 +195,9 @@
     <section class="hero wrap" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow hero-location"><span></span> Karnataka, India</p>
-        <h1 id="hero-title">Ridhan <em>Teli.</em></h1>
+        <h1 id="hero-title">Ridhan <span class="signature"><em>Teli</em><svg viewBox="0 0 120 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25"><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(-40 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(-32 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(-24 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(-16 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(-8 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(0 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(8 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(16 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(24 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(32 60 50)"/><ellipse cx="60" cy="50" rx="53" ry="18" transform="rotate(40 60 50)"/><circle cx="60" cy="50" r="6" fill="currentColor"/></svg></span></h1>
         <p class="intro">I’m a student and the co-founder &amp; CTO of <a href="#modulark">Modulark</a> and <a href="#morvek">Morvek</a>.</p>
-        <p class="hero-note">I write software for schools, map wildfires and build model rockets.</p>
+        <p class="hero-note">I build software for schools, make sense of satellite fire data and launch model rockets.</p>
         <div class="hero-links"><a class="text-link" rel="me" href="https://www.linkedin.com/in/ridhanteli/">LinkedIn <span aria-hidden="true">↗</span></a>
 <a class="text-link" rel="me" href="https://github.com/ridhanteli">GitHub <span aria-hidden="true">↗</span></a>
 <a class="text-link" rel="me" href="https://www.instagram.com/ridhanteli.exe/">Instagram <span aria-hidden="true">↗</span></a></div>
@@ -148,7 +205,7 @@
 
       <figure class="instrument" aria-label="Interactive illustrations of selected projects">
         <div class="instrument-view" id="instrument-view">
-          <div class="instrument-top" aria-hidden="true"><span>Project sketches</span><span class="instrument-cross">+</span></div>
+          <div class="instrument-top" aria-hidden="true"><span>Interactive sketches</span><span class="instrument-cross">+</span></div>
           <div class="art-fallback" aria-hidden="true"></div>
           <canvas id="sketch" aria-hidden="true"></canvas>
           <div class="instrument-bottom">
@@ -172,6 +229,11 @@
     </div>
     <section class="work-section wrap" id="projects" aria-labelledby="work-title">
       <div class="section-heading reveal"><h2 id="work-title">Selected <em>work.</em></h2><span>Software &amp; hardware</span></div>
+      <div class="directory" role="group" aria-label="Jump to a project"><a href="#tars-v"><small>01 / Personal build</small>TARS V <span aria-hidden="true">↓</span></a>
+<a href="#emberline"><small>02 / Wildfire data</small>Emberline <span aria-hidden="true">↓</span></a>
+<a href="#rocket"><small>03 / CBSE Skill Expo</small>TVC Rocket <span aria-hidden="true">↓</span></a>
+<a href="#prudence"><small>04 / School website</small>Prudence School <span aria-hidden="true">↓</span></a>
+<a href="#yuvipep"><small>05 / YuviPep internship</small>Posture correction <span aria-hidden="true">↓</span></a></div>
       <div class="projects-grid">
         <article class="project tars-feature" id="tars-v">
           <div class="project-copy tars-copy">
@@ -281,6 +343,10 @@
         </div>
       </div>
     </section>
+    <aside class="bio wrap" aria-labelledby="bio-title">
+      <div><h2 id="bio-title">Short bio</h2><button hidden id="copy-bio" type="button">Copy bio</button><span role="status" id="bio-status"></span></div>
+      <p id="short-bio">Ridhan Teli is a student in Karnataka, India, and co-founder and chief technology officer of Modulark and Morvek. He worked on Emberline, a wildfire data project for the NASA Space Apps Challenge, and co-created the TVC Rocket project that placed first in Karnataka at the CBSE Skill Expo.</p>
+    </aside>
   </main>
 
   <footer class="site-footer" id="contact">
